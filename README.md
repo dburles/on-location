@@ -53,6 +53,8 @@ Web apps whose screens change with data, sign-in, errors or steps, whatever they
 
 It can't show whether your real server answers the way the made-up one does, so keep testing the two together. Some things can't be made up, such as video calls.
 
+**On Location is still being tested, and the spec is evolving.** It stays at version 0.1.0 until it settles, so use the newest copy.
+
 ## Use it
 
 Ask your agent, from inside your project:
