@@ -81,6 +81,10 @@ Storybook is for building and documenting components. On Location is for seeing 
 - **It's shaped around your project.** Your agent writes it for your app, following the framework and structure you already have.
 - **It's made for agents as well as people.** Each screen says when it's ready, whether it can be trusted and why it looks the way it does, so an agent can review them all by itself.
 
+## Write a spec like this
+
+On Location is a seed: a spec that stays the same, while what grows from it takes the shape of your project. To write one of your own, start with [Seedbed](https://github.com/dburles/seedbed).
+
 ## Licence
 
 [MIT No Attribution](LICENSE). Use it, change it and build on it however you like, with no need to credit anyone.
