@@ -503,6 +503,14 @@ If the project has a checklist for reviews or pull requests, add a line there to
 
 **What you did**, for the person: the verdict, where the made-up world went, how many screens and situations, what was left out and why, and anything odd you found in the app.
 
+**What you learned**, for the next version of this page. If something here was wrong, missing or unclear, or cost you a lot of time, other projects will meet it too. Show the person a short note, and offer to open an issue at <https://github.com/dburles/on-location/issues>, or add to one that's there:
+
+- what went wrong or took too long, and why, as far as you know
+- what would have to be true in any project to avoid it
+- this page's version, and roughly what kind of app it is
+
+**It's public, so nothing is posted until they've seen the exact words and said yes.** Describe the problem and not the project: no names, code, addresses or words from its screens. If there's nothing worth sharing, don't ask.
+
 ### The guide
 
 ````md
@@ -510,7 +518,7 @@ If the project has a checklist for reviews or pull requests, add a line there to
 
 Opens any screen of <project>, in any situation, from its own address. It runs the real app with a made-up server, so nothing is saved, sent or paid for. It's only for development, and is never published.
 
-Built from version <the one at the top of the spec> of the On Location spec: <https://github.com/dburles/on-location>. To update it, follow "Update a project that has it" in the newest `SPEC.md` there.
+Built from version <the one at the top of the spec> of the On Location spec: <https://github.com/dburles/on-location>. To update it, follow "Update a project that has it" in the newest `SPEC.md` there. If it gets something wrong that other projects would meet too, see "What you learned" there.
 
 ## Open a screen
 
@@ -614,7 +622,7 @@ The spec gets better after a project is built from it. An update brings those im
 7. **Check it.** Every situation that was `ready` still is, with the same words on screen, unless a change explains it. Do whatever each change says to check. If anything about readiness or failures changed, [break it on purpose](#7-prove-it-works) again.
 8. **Write down the new version**, in the guide and in the tool. Bring the guide and the lines in the agents' file up to date, and add anything you left out to the guide's list of differences.
 
-If you can't finish, leave the old version number in place, and say what's left.
+If you can't finish, leave the old version number in place, and say what's left. Either way, offer to [share what you learned](#9-leave-it-so-others-can-use-it).
 
 ### Changes
 

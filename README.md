@@ -116,6 +116,17 @@ To add it, ask your agent:
 Download https://raw.githubusercontent.com/dburles/on-location/main/COMPARE.md, read all of it rather than a summary, and follow it on this project.
 ```
 
+## Share what you learned
+
+The spec gets better from being used. If you or your agent hit a problem that others would meet too, please share it. [Open an issue](https://github.com/dburles/on-location/issues), or ask your agent to draft one. Say:
+
+- what went wrong, or took too long
+- why, as far as you know
+- what would have to be true in any project to avoid it
+- which version you used, and roughly what kind of app it was for
+
+Issues are public, so leave out anything private. They're more useful than pull requests here, as a lesson has to be made general, and tried, before it goes in. A fix for one framework is welcome as evidence, but the spec will only take what's true of any project.
+
 ## Write a spec like this
 
 On Location is a seed: a spec that stays the same, while what grows from it takes the shape of your project. To write one of your own, start with [Seedbed](https://github.com/dburles/seedbed).

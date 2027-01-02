@@ -168,6 +168,14 @@ A comparison that says nothing changed when something did is worse than none.
 - **Say what to do about false alarms.** If someone is asked to look at a difference that means nothing, that's a fault in this tool. Fix its cause then, as real use finds these better than testing does.
 - **Tell the person** what a full run covers and how long it took, which screens wouldn't hold still, and anything you couldn't check.
 
+**What you learned**, for the next version of this page. If something here was wrong, missing or unclear, or cost you a lot of time, other projects will meet it too. Show the person a short note, and offer to open an issue at <https://github.com/dburles/on-location/issues>, or add to one that's there:
+
+- what went wrong or took too long, and why, as far as you know
+- what would have to be true in any project to avoid it
+- this page's version, and roughly what kind of app it is
+
+**It's public, so nothing is posted until they've seen the exact words and said yes.** Describe the problem and not the project: no names, code, addresses or words from its screens. If there's nothing worth sharing, don't ask.
+
 ## What it can't do
 
 - Say whether a screen was right to begin with. It only says what changed.
