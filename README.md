@@ -1,8 +1,8 @@
 # On Location
 
-See every screen of your app, in every situation, without the work of getting there.
+Open any screen of your app, in any situation, from its own address.
 
-Error messages, empty lists, expired codes and step 4 of signing up are slow to reach, for people and agents alike. So they rarely get looked at, and faults in them go unnoticed. On Location runs your real app with a made-up server, goes straight to any of them, and says why it looks the way it does. It's for development only, and is never part of what you publish.
+Error messages, empty lists, expired codes and step 4 of signing up are slow to reach, for people and agents alike. So they rarely get looked at, and faults in them go unnoticed. On Location runs your real app with a made-up server, goes to the screen you choose, and says why it looks the way it does. It's for development only, and is never part of what you publish.
 
 There's no package to install. It's a **seed**: one [spec](SPEC.md) that your coding agent reads, and then builds the version that fits your project.
 
@@ -79,7 +79,7 @@ It reads what has changed since your version, and proposes what suits your proje
 
 Storybook is for building and documenting components. On Location is for seeing the screens of your real app, as people get them.
 
-- **Your app does the work.** Routing, sign-in and data loading are your app's own, so there's nothing to recreate. You make up the outside world once, and each situation only says what's different.
+- **It runs your app**, with its own routing, sign-in and data loading. The outside world is made up once, and each situation only says what's different.
 - **It's made for agents as well as people.** Each screen says when it's ready and whether it can be trusted, so an agent can review them all by itself.
 
 ## Add-ons
@@ -88,22 +88,22 @@ Each add-on is a spec of its own, for something that not every project needs. Se
 
 ### Compare
 
-Change a button on one screen, and you may have changed it on ten others. [Compare](COMPARE.md) finds out. It's visual regression testing, without the chores.
+[Compare](COMPARE.md) is for visual regression testing. It shows what a change did to how your screens look, including the ones you didn't mean to change.
 
 When a change is finished:
 
 1. **Your agent says what should change**, before it looks: which screens, and how.
 2. **Code compares every screen**, before and after, at phone and computer sizes, in light and dark.
 3. **A fresh agent judges what differs**, as whoever made the change sees what they meant to do.
-4. **You get only what needs a decision**, and often that's nothing.
+4. **You're asked about what needs a decision.** The rest is summed up in a line.
 
 For example, you ask for a solid red Delete button in the box that asks "Are you sure?". The box changes, as predicted. So does the button on the page behind it, because the two share a style. Nobody predicted that, so you get one question: did you want both?
 
-Most visual regression tests leave you with saved pictures to keep up to date, and piles of differences to approve. With Compare:
+How it differs from most visual regression tests:
 
-- **The changes you meant don't need approving**, as they were predicted. One that should have happened and didn't is caught too.
-- **Differences are grouped by cause.** If one edit alters forty screens, that's one thing to look at.
-- **There are no pictures to look after.** Both sets are made fresh each time, then thrown away.
+- **It starts from a prediction**, so a change you meant doesn't need approving, and one that should have happened and didn't is reported.
+- **Differences are grouped by cause.** If one edit alters forty screens, it's reported once.
+- **No pictures are kept.** Both sets are made fresh each time, then thrown away.
 
 It only says what changed, and not whether a screen was right to begin with. To add it, ask your agent:
 
