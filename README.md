@@ -83,6 +83,39 @@ Storybook is for building and documenting components. On Location is for seeing 
 - **It's shaped around your project.** Your agent writes it for your app, following the framework and structure you already have.
 - **It's made for agents as well as people.** Each screen says when it's ready, whether it can be trusted and why it looks the way it does, so an agent can review them all by itself.
 
+## Add-ons
+
+Add-ons are seeds of their own, for things that not every project needs. Each one builds on On Location, so set that up first.
+
+### Compare
+
+Change a button on one screen, and you may have changed it on ten others. [Compare](COMPARE.md) finds out. It's for visual regression testing, built on the screens that On Location can already open.
+
+When a change is finished:
+
+1. **Your agent says what should change**, before it looks: which screens, and how.
+2. **Code compares every screen**, before the change and after it, at phone and computer sizes, in light and dark. It's exact, so it catches what eyes miss.
+3. **A fresh agent judges what differs.** It didn't make the change, so it sees what's there and not what was meant.
+4. **You get only what needs a decision**, and often that's nothing.
+
+For example, you ask for a solid red Delete button in the box that asks "Are you sure?". The box changes, as predicted. So does the button on the page behind it, because the two share a style. Nobody predicted that, so you get one question: did you want both?
+
+Visual regression tests are often tiresome, with saved pictures to keep up to date and piles of differences to approve. Compare is different:
+
+- **It knows what you meant.** Differences are held up against the prediction, so the ones you wanted don't need approving one by one. A screen that should have changed and didn't is caught too.
+- **It knows what each screen is for.** On Location records why each one looks the way it does, so a difference can be judged and not only spotted.
+- **It groups by cause.** If one edit alters forty screens, that's one thing to look at.
+- **There are no pictures to look after.** Before and after are both made fresh each time, then thrown away.
+- **It covers what's hard to reach**, such as errors, empty lists and the last step of a form, as On Location already goes there.
+
+It only says what changed, and not whether a screen was right to begin with. It can't see a screen that isn't in On Location.
+
+To add it, ask your agent:
+
+```text
+Download https://raw.githubusercontent.com/dburles/on-location/main/COMPARE.md, read all of it rather than a summary, and follow it on this project.
+```
+
 ## Write a spec like this
 
 On Location is a seed: a spec that stays the same, while what grows from it takes the shape of your project. To write one of your own, start with [Seedbed](https://github.com/dburles/seedbed).

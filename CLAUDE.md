@@ -2,7 +2,7 @@
 
 This is for changing the spec itself. If you're here to use On Location on a project, read `SPEC.md` instead and ignore this file.
 
-`SPEC.md` is a seed: an agent reads it, and nothing else, and builds a version that suits its project. So it stays one file that makes sense by itself. Keep the repository to the spec, the README, the licence and this file. No examples, code or pictures.
+`SPEC.md` is a seed: an agent reads it, and nothing else, and builds a version that suits its project. So it stays one file that makes sense by itself. Keep the repository to the spec, its add-ons, the README, the licence and this file. No examples, code or pictures.
 
 ## Keep the result fluid
 
@@ -16,6 +16,14 @@ The spec is fixed so that what grows from it can be fluid. Notes for every frame
 Only what has to be the same in every project is exact: addresses, the report, `screenList` and `checkScreens`, the fields of a situation, the name and the look.
 
 Before finishing any change to `SPEC.md`, read each new line against this list, and cut what fails.
+
+## Add-ons
+
+An add-on is a seed of its own, for something useful that not every project with On Location needs. `COMPARE.md`, for visual regression testing, is one. Everything here applies to add-ons too, and:
+
+- **`SPEC.md` never depends on one**, or mentions one. The README is where people find them.
+- **An add-on relies only on what's the same in every project.** If it needs something that isn't, ask whether that belongs in `SPEC.md`, for everyone.
+- **Each has its own version and list of changes.**
 
 ## Before 1.0.0
 
